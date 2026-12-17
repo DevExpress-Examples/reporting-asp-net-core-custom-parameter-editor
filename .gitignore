@@ -311,3 +311,7 @@ TesterMetadata.xml
 
 # Visual Studio Code Rules
 editorconfig
+
+# Local npm settings and converter backups
+.npmrc
+*.bak

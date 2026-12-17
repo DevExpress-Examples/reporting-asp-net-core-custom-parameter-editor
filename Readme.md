@@ -21,6 +21,7 @@ This example demonstrates how to use custom types for report parameters, create 
 
 ## Documentation  
 
+- [Create Editors for Custom Parameter Types in an ASP.NET Core Application](https://docs.devexpress.com/XtraReports/403190/web-reporting/asp-net-core-reporting/report-parameters-in-asp-net-core-applications/create-editors-for-custom-parameter-types)
 - [Use Report Parameters](https://docs.devexpress.com/XtraReports/4812/detailed-guide-to-devexpress-reporting/shape-report-data/use-report-parameter)
 - [XML Serialization](https://docs.devexpress.com/XtraReports/10011/detailed-guide-to-devexpress-reporting/store-and-distribute-reports/store-report-layouts-and-documents/xml-serialization)
 - [Reporting — Safe Deserialization](https://docs.devexpress.com/XtraReports/404485/safe-deserialization)

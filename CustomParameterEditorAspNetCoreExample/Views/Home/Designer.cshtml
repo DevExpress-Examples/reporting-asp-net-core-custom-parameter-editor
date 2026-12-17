@@ -1,7 +1,7 @@
 @model DevExpress.XtraReports.UI.XtraReport
 
 <script type="text/html" id="custom-parameter-editor">
-    <div data-bind="dxTextBox: { value: value }, dxValidator: { validationRules: [{ type: 'email', message: 'Email is not valid.' }]}"></div>
+    <div data-bind="dxTextBox: { value: value, onValueChanged: onValueChanged }, dxValidator: { validationRules: [{ type: 'email', message: 'Email is not valid.' }]}"></div>
 </script>
 <script type="text/javascript">
     function reportDesignerInit(sender, e) {

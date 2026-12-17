@@ -34,7 +34,6 @@ var contentDirectoryAllowRule = DirectoryAccessRule.Allow(new DirectoryInfo(Path
 AccessSettings.ReportingSpecificResources.SetRules(contentDirectoryAllowRule, UrlAccessRule.Deny());
 DevExpress.XtraReports.Configuration.Settings.Default.UserDesignerOptions.DataBindingMode = DevExpress.XtraReports.UI.DataBindingMode.Expressions;
 app.UseDevExpressControls();
-System.Net.ServicePointManager.SecurityProtocol |= System.Net.SecurityProtocolType.Tls12;
 if (app.Environment.IsDevelopment()) {
     app.UseDeveloperExceptionPage();
 }
